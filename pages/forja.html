@@ -46,35 +46,38 @@
         >
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="realmNavbar">
-          <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
-            <li class="nav-item">
-              <a
-                class="nav-link text-uppercase fw-semibold px-3 text-gold"
-                href="#"
-                ><i class="bi bi-collection me-1"></i> Acervo</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link text-uppercase fw-semibold px-3" href="#"
-                ><i class="bi bi-box-arrow-in-right me-1"></i> Login</a
-              >
-            </li>
-            <li class="nav-item ms-lg-2">
-              <a
-                class="btn btn-outline-danger btn-sm rounded-circle d-flex align-items-center justify-center p-2"
-                href="#"
-                title="Perfil"
-              >
-                <i class="bi bi-person-fill"></i>
-              </a>
-            </li>
-          </ul>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="collapse navbar-collapse" id="realmNavbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
+              <li class="nav-item">
+                <a
+                  aria-current="page"
+                  class="nav-link nav-link-realm active"
+                  href="/pages/obra.html"
+                  >ACERVO</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase fw-semibold px-3" href="#"
+                  ><i class="bi bi-box-arrow-in-right me-1"></i> Login</a
+                >
+              </li>
+              <li class="nav-item ms-3 ms-lg-2">
+                <a
+                  class="btn btn-outline-danger btn-sm rounded-circle d-inline-flex align-items-center justify-center p-2"
+                  href="#"
+                  title="Perfil"
+                >
+                  <i class="bi bi-person-fill"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </nav>
     <main class="flex-grow-1">
-      <!-- 2. Banner de Cabeçalho da Obra -->
       <div class="container my-4">
         <div class="p-5 rounded banner-hero border shadow-lg">
           <div class="row align-items-end g-4">
@@ -89,10 +92,28 @@
                   Sessão 42</span
                 >
               </div>
-              <h1 class="display-4 fw-bold text-light mb-3">
-                As Crônicas de Eldoria
-              </h1>
-              <p class="lead text-muted-realm mb-0">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img
+                  id="obraCapaHero"
+                  src=""
+                  alt="Capa da Obra"
+                  class="rounded border border-secondary d-none"
+                  style="width: 80px; height: 80px; object-fit: cover"
+                />
+                <div>
+                  <span
+                    id="obraMetaHero"
+                    class="badge bg-dark border border-secondary text-gold mb-2 d-none"
+                  ></span>
+                  <h1
+                    id="obraTituloHero"
+                    class="display-4 fw-bold text-light mb-0"
+                  >
+                    As Crônicas de Eldoria
+                  </h1>
+                </div>
+              </div>
+              <p id="obraDescricaoHero" class="lead text-muted-realm mb-0">
                 Nas sombras de um império desmoronado, velhos pactos são
                 cobrados com sangue. O mundo está morrendo, mas alguns se
                 recusam a cair sem lutar, agarrando-se a magias proibidas e
@@ -158,7 +179,6 @@
                 </div>
               </div>
             </div>
-            <!-- Card com List-Group de Eventos -->
             <div class="card bg-card-realm border shadow">
               <div
                 class="card-header bg-dark-realm border-bottom border-realm py-3"
@@ -207,7 +227,6 @@
               </ul>
             </div>
           </aside>
-          <!-- Coluna Principal (col-lg-9): Dramatis Personae -->
           <section class="col-lg-9">
             <div
               class="d-flex align-items-center justify-content-between border-bottom border-realm pb-3 mb-4"
@@ -228,9 +247,7 @@
                 >4 Heróis</span
               >
             </div>
-            <!-- Grid de Personagens -->
-            <div class="row row-cols-1 row-cols-md-2 g-3">
-              <!-- Personagem 1: Vorgoth -->
+            <div class="row row-cols-1 row-cols-md-2 g-3" id="gridPersonagens">
               <div class="col">
                 <div
                   class="card bg-card-realm border text-light h-100 char-card"
@@ -424,7 +441,6 @@
         </div>
       </div>
     </main>
-    <!-- 5. Modal Bootstrap 5 para Ficha Detalhada -->
     <div
       aria-hidden="true"
       aria-labelledby="modalCharacterName"
@@ -531,7 +547,6 @@
         </div>
       </div>
     </div>
-    <!-- 6. Rodapé Padronizado Bootstrap -->
     <footer class="bg-dark-realm border-top border-realm mt-auto">
       <div class="container text-center py-4">
         <p class="font-serif fs-5 text-muted-realm fst-italic mb-3">
@@ -553,10 +568,9 @@
         </p>
       </div>
     </footer>
-    <!-- Bootstrap 5.3.3 Bundle JS -->
     <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="/js/user.js"></script>
-    <!-- Script para preenchimento dinâmico do Modal -->
+    <script src="/js/api.js"></script>
     <script>
       function setModalData(
         name,

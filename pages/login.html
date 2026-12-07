@@ -21,10 +21,8 @@
     <div class="container py-5">
       <div class="row justify-content-center">
         <div class="col-11">
-          <!-- Grimdark Card -->
           <div class="card grimdark-card shadow-lg">
             <div class="card-body p-4 p-md-5">
-              <!-- Heraldic Logo -->
               <div class="text-center mb-4">
                 <div class="heraldic-logo-container mb-3">
                   <img
@@ -42,9 +40,7 @@
                   Identifique-se, Guardião.
                 </p>
               </div>
-              <!-- Login Form with Bootstrap 5 Validation -->
               <form class="needs-validation" id="realmLoginForm" novalidate="">
-                <!-- Nome de Guardião -->
                 <div class="mb-3 text-start">
                   <label class="form-label form-label-custom" for="guardianName"
                     >Nome de Guardião</label
@@ -66,7 +62,6 @@
                     </div>
                   </div>
                 </div>
-                <!-- Senha do Códice -->
                 <div class="mb-4 text-start">
                   <label
                     class="form-label form-label-custom"
@@ -99,7 +94,6 @@
                     </div>
                   </div>
                 </div>
-                <!-- Botão de Submissão -->
                 <div class="d-grid mb-4">
                   <button
                     class="btn btn-blood-realm d-flex justify-content-center align-items-center gap-2"
@@ -111,7 +105,6 @@
                     <i class="bi bi-chevron-right small"></i>
                   </button>
                 </div>
-                <!-- Links de Rodapé -->
                 <div
                   class="text-center pt-3 border-top border-secondary-subtle"
                   style="border-color: rgba(176, 141, 87, 0.25) !important"
@@ -132,7 +125,6 @@
         </div>
       </div>
     </div>
-    <!-- Bootstrap 5.3.3 Bundle JS -->
     <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
@@ -147,14 +139,12 @@
         const toggleIcon = document.getElementById("toggleIcon");
         const submitBtn = document.getElementById("submitBtn");
 
-        // Alternar visibilidade da senha
         toggleBtn.addEventListener("click", function () {
           const isPassword = passwordInput.getAttribute("type") === "password";
           passwordInput.setAttribute("type", isPassword ? "text" : "password");
           toggleIcon.className = isPassword ? "bi bi-eye" : "bi bi-eye-slash";
         });
 
-        // Validação com classes nativas do Bootstrap 5
         form.addEventListener(
           "submit",
           function (event) {
@@ -164,7 +154,6 @@
             } else {
               event.preventDefault();
 
-              // Simulação de entrada no Reino
               submitBtn.disabled = true;
               submitBtn.innerHTML =
                 '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Abertura dos Portões...';

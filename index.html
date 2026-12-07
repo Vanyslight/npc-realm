@@ -14,17 +14,18 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/style.css" />
-    <!-- Google Fonts: EB Garamond & Hanken Grotesk -->
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   </head>
   <body>
-    <!-- Navbar -->
     <nav
       class="navbar navbar-expand-lg navbar-dark navbar-np sticky-top shadow-sm py-2"
     >
       <div class="container-fluid px-lg-5">
-        <a class="navbar-brand d-flex align-items-center gap-3 py-1" href="#">
+        <a
+          class="navbar-brand d-flex align-items-center gap-3 py-1"
+          href="/index.html"
+        >
           <img
             alt="NPCRealm"
             class="d-inline-block align-text-top rounded-1"
@@ -58,17 +59,19 @@
               <a
                 aria-current="page"
                 class="nav-link nav-link-realm active"
-                href="#"
+                href="/pages/obra.html"
                 >ACERVO</a
               >
             </li>
             <li class="nav-item">
-              <a class="nav-link nav-link-realm" href="#">LOGIN</a>
+              <a class="nav-link nav-link-realm" href="/pages/login.html"
+                >LOGIN</a
+              >
             </li>
             <li class="nav-item ms-lg-2">
               <a
                 class="avatar-btn text-decoration-none shadow-sm"
-                href="#"
+                href="/pages/login.html"
                 title="Perfil do Usuário"
               >
                 <i class="bi bi-person-fill fs-5"></i>
@@ -78,10 +81,8 @@
         </div>
       </div>
     </nav>
-    <!-- Main Content Area -->
     <main class="flex-grow-1">
       <div class="container py-5">
-        <!-- Title Header -->
         <div class="text-center mb-5">
           <h1
             class="font-serif-realm display-5 fw-bold text-uppercase tracking-wider mb-3 acervo"
@@ -98,9 +99,7 @@
             aguardam aqueles corajosos o suficiente para explorar.
           </p>
         </div>
-        <!-- Realm Cards Grid -->
         <div class="row g-4 justify-content-center">
-          <!-- Card 1: A Cidade de Ferro -->
           <div class="col-12 col-md-6 col-lg-4">
             <div
               class="card realm-card h-100 shadow border text-light overflow-hidden"
@@ -144,16 +143,14 @@
                     >PERIGO ALTO</span
                   >
                 </div>
-                <button
+                <a
+                  href="/pages/forja.html"
                   class="btn btn-realm w-100 py-2 text-uppercase"
-                  type="button"
+                  >Explorar</a
                 >
-                  Explorar
-                </button>
               </div>
             </div>
           </div>
-          <!-- Card 2: Pântano dos Sussurros -->
           <div class="col-12 col-md-6 col-lg-4">
             <div
               class="card realm-card h-100 shadow border text-light overflow-hidden"
@@ -197,16 +194,14 @@
                     >MALDIÇÃO</span
                   >
                 </div>
-                <button
+                <a
+                  href="/pages/forja.html"
                   class="btn btn-realm w-100 py-2 text-uppercase"
-                  type="button"
+                  >Explorar</a
                 >
-                  Explorar
-                </button>
               </div>
             </div>
           </div>
-          <!-- Card 3: Arquivo Profano -->
           <div class="col-12 col-md-6 col-lg-4">
             <div
               class="card realm-card h-100 shadow border text-light overflow-hidden"
@@ -250,19 +245,17 @@
                     >MAGIA NEGRA</span
                   >
                 </div>
-                <button
+                <a
+                  href="/pages/forja.html"
                   class="btn btn-realm w-100 py-2 text-uppercase"
-                  type="button"
+                  >Explorar</a
                 >
-                  Explorar
-                </button>
               </div>
             </div>
           </div>
         </div>
       </div>
     </main>
-    <!-- Footer -->
     <footer
       class="mt-auto py-5 border-top border-dark-subtle"
       style="background-color: #140d01"
@@ -273,7 +266,7 @@
           class="font-serif-realm fst-italic fs-4 mb-3"
           style="color: var(--np-text-muted)"
         >
-          The realms are deep and full of shadows.
+          "The realms are deep and full of shadows."
         </p>
         <div class="d-flex justify-content-center gap-4 my-3">
           <i class="bi bi-shield-slash footer-icon" title="Combate"></i>
@@ -292,7 +285,7 @@
         </p>
       </div>
     </footer>
-    <!-- Bootstrap 5.3.3 JS Bundle -->
     <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/user.js"></script>
   </body>
 </html>
