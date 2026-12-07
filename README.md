@@ -96,7 +96,7 @@ https://github.com/Vanyslight/npc-realm.git
   - Execução via script registrado no `package.json`: `npm run json:server:routes`
   - Ou via Execução explícita: `json-server --watch db.json --routes routes.json`
 - O comando para execução do JSON Server deve ser aplicado no diretório raiz do projeto, ou seja, que contém o arquivo `db.json` e `routes.json`.
-  - Por padrão, a aplicação JSON Server executa no endereço `localhost:3000`
+  - Por padrão, a aplicação JSON Server executa no endereço `localhost:3001`
 - Executar o projeto frontend.
 
 ## 📱 Telas da aplicação
